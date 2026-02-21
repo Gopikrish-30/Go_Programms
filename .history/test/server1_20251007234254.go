@@ -1,0 +1,16 @@
+package main
+
+import(
+	"fmt"
+	"rpc"
+	"net/rpc"
+)
+
+type Calculator1 struct{}
+
+func (c * Calculator1) Add(number [2]int , reply *int) error{
+	*reply = number[0] + number[1]
+	return nil
+}
+
+func mai

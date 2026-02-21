@@ -1,0 +1,10 @@
+package main
+
+import(
+	"net"
+	"net/rpc"
+)
+
+type calsi struct{}
+
+func (c *calsi) Add(num [2]int)

@@ -1,0 +1,11 @@
+package Main 
+
+import(
+	"fmt"
+	"net"
+	"net/rpc"
+)
+
+type Calculator struct{}
+
+func (c*Calculator) add(numbers 2[int], r)

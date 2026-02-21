@@ -1,0 +1,9 @@
+package main
+
+import(
+	"fmt"
+	"net"
+	"net/rpc"
+)
+
+type Calc struct{}

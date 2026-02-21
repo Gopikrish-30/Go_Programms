@@ -1,0 +1,11 @@
+package main
+
+import(
+	"fmt"
+	"net"
+	"net/rpc"
+)
+
+type Calc struct{}
+
+func (c *Calc) Add(nu)
